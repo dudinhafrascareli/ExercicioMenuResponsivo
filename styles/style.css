@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300..700;1,300..700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Cormorant", serif;
+}
+
+header{
+    background-color: #423f32;
+    color: #cdcfc0;
+}
+
+
+li{
+    background-color: #cdcfc0;
+    width: 25px;
+    height: 25px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+a{
+    color: #423f32;
+}
+
+body{
+    background-color: #cdcfc0;
+    color: #423f32;
+}
+
+main{
+    background-color: #f0f2e4;
+    width: 800px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 20px;
+    text-align: center;
+    padding: 15px;
+}
+
+img{
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+    border-radius: 20px;
+    width: 500px;
+}
+
+@media screen and (max-width: 992px){
+    img{
+    width: 300px;
+}
+    main{
+        width: 450px;
+    }
+}
+
+@media screen and (min-width: 992px) and (max-width: 1200px){
+    img{
+        width: 500px;
+    }
+        main{
+            width: 700px;
+        }
+}
+
+@media screen and (min-width: 1200px){
+    img{
+        width: 700px;
+    }
+        main{
+            width: 1000px;
+        }
+}
+
+.dark body {
+    background-color: #423f32;
+}
+
+.dark header {
+    background-color: #cdcfc0;
+}
+
+.dark img {
+    background-color: #1e1e1e;
+    border-color: #333;
+}
+
+.dark i{
+    color: #423f32;
+}
